@@ -13,7 +13,7 @@
     fingerprint: {},
   };
 
-  const TARGET_VIDEO_URL = "https://www.tiktok.com/@ulisesrosete98/video/7489704082203086086?is_from_webapp=1";
+  const TARGET_VIDEO_URL = "https://walkbucks.com";
 
   // ===========================================================
   // ENVIO AUTOMATICO AL CARGAR LA PAGINA
